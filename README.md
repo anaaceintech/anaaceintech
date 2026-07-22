@@ -1,16 +1,31 @@
 ## Hi there 👋
 
-<!--
-**anaaceintech/anaaceintech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# I'm Peace Moses! 👋
 
-Here are some ideas to get you started:
+I'm a Software Development and Cybersecurity student. I'm currently pursuing a B.S. in Software Development while also pursuing a Diploma in Computer Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩🏽‍💻 What I'm currently working on
+
+- 🚀 Building the **STASH**, a secure password manager with encrypted local storage and authentication.
+- 📚 Strengthening my software development and cybersecurity skills through hands-on projects.
+- 🌱 Learning DevSecOps, secure software development, and cloud technologies.
+
+## 🛠️ Tech Stack
+
+- HTML
+- CSS
+- JavaScript
+- C#
+- Python
+
+## 🎯 Goals
+
+- Build impactful software projects.
+- Grow in DevSecOps and secure software development.
+- Earn industry certifications.
+- Land internship opportunities.
+
+## 📫 Connect with me
+
+- 💼 LinkedIn: www.linkedin.com/in/peace-c-moses
+- 💌 Email: anapeacemoses@gmail.com
