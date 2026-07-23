@@ -8,7 +8,7 @@ I'm a Software Development and Cybersecurity student. I'm currently pursuing a B
 
 ## 👩🏽‍💻 What I'm currently working on
 
-- 🚀 Building **Stash**, a secure password manager with encrypted local storage and authentication.
+- 🚀 Building **PageMe**, a portfolio-made-easy app.
 - 📚 Strengthening my software development and cybersecurity skills through hands-on projects.
 - 🌱 Learning DevSecOps, secure software development, and cloud technologies.
 
