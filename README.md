@@ -8,9 +8,7 @@ I'm a Software Development and Cybersecurity student. I'm currently pursuing a B
 
 ## 👩🏽‍💻 What I'm currently working on
 
-- 🚀 Building **PageMe**, a portfolio-made-easy app.
-- 📚 Strengthening my software development and cybersecurity skills through hands-on projects.
-- 🌱 Learning DevSecOps, secure software development, and cloud technologies.
+- 🚀 Building **PageMe** and **dispatchlens** 
 
 ## 🛠️ Tech Stack
 
@@ -20,14 +18,6 @@ I'm a Software Development and Cybersecurity student. I'm currently pursuing a B
 - C#
 - Python
 
-## 🎯 Goals
-
-- Build impactful software projects.
-- Grow in DevSecOps and secure software development.
-- Earn industry certifications.
-- Land internship opportunities.
-
 ## 📫 Connect with me
 
-- 💼 LinkedIn: www.linkedin.com/in/peace-c-moses
 - 💌 Email: anapeacemoses@gmail.com
