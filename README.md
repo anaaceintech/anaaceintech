@@ -2,7 +2,8 @@
 
 I'm Peace Moses! 
 
-I'm a Software Development and Cybersecurity student. I'm currently pursuing a B.S. in Software Development and a Diploma in Computer Science.
+I'm a Software Development and Cybersecurity student. I'm currently pursuing a B.S. in Software Development 
+
 
 💡 Always learning, always building.
 
